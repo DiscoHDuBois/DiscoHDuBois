@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,arch,redhat,ubuntu,kali,debian,bsd,apple,c,cpp,rust,py,java,js,react,html,css,lua,latex,md,sqlite,postgres,mysql,flask,cassandra,matlab,vscodium,vscode,neovim,vim,eclipse,sublime,git,github,githubactions,gitlab,stackoverflow,docker,regex,bash,powershell,discord,notion,obsidian,npm,svg,windows&perline=15" />
+    <img src="https://skillicons.dev/icons?i=linux,arch,redhat,ubuntu,kali,debian,bsd,apple,c,cpp,rust,py,java,js,react,php,html,css,lua,latex,md,sqlite,postgres,mysql,flask,cassandra,matlab,vscodium,vscode,neovim,vim,eclipse,sublime,git,github,githubactions,gitlab,stackoverflow,docker,regex,bash,powershell,discord,notion,obsidian,npm,svg,windows&perline=15" />
 </p>
 <p align="center"><em> Some of these are here just because they have a nice icon
 
